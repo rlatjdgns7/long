@@ -1,0 +1,441 @@
+{
+  "title": "알면",
+  "audioFile": "audio/11.mp3",
+  "fps": 30,
+  "totalDurationInFrames": 1009,
+  "scenes": [
+    {
+      "id": "scene-001",
+      "startFrame": 0,
+      "endFrame": 164,
+      "mediaFile": "media/ë¤ì´ë¡ë (2).jpg",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "두번째, 이왕이랑 동갑내기 라이벌인데 성격은 정반대인 분이 계세요.",
+          "startFrame": 0,
+          "endFrame": 164,
+          "words": [
+            {
+              "word": "두번째,",
+              "startFrame": 0,
+              "endFrame": 32
+            },
+            {
+              "word": "이왕이랑",
+              "startFrame": 34,
+              "endFrame": 51
+            },
+            {
+              "word": "동갑내기",
+              "startFrame": 51,
+              "endFrame": 68
+            },
+            {
+              "word": "라이벌인데",
+              "startFrame": 68,
+              "endFrame": 95
+            },
+            {
+              "word": "성격은",
+              "startFrame": 95,
+              "endFrame": 116
+            },
+            {
+              "word": "정반대인",
+              "startFrame": 116,
+              "endFrame": 135
+            },
+            {
+              "word": "분이",
+              "startFrame": 135,
+              "endFrame": 142
+            },
+            {
+              "word": "계세요.",
+              "startFrame": 142,
+              "endFrame": 164
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-002",
+      "startFrame": 178,
+      "endFrame": 220,
+      "mediaFile": "media/ë¤ì´ë¡ë (2).jpg",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "바로 난명 조식입니다.",
+          "startFrame": 178,
+          "endFrame": 220,
+          "words": [
+            {
+              "word": "바로",
+              "startFrame": 178,
+              "endFrame": 178
+            },
+            {
+              "word": "난명",
+              "startFrame": 178,
+              "endFrame": 191
+            },
+            {
+              "word": "조식입니다.",
+              "startFrame": 191,
+              "endFrame": 220
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-003",
+      "startFrame": 235,
+      "endFrame": 339,
+      "mediaFile": "media/overlay_frame.png",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "이분은 산속에 있었지만 조용히 책만 읽은게 아닙니다.",
+          "startFrame": 235,
+          "endFrame": 339,
+          "words": [
+            {
+              "word": "이분은",
+              "startFrame": 235,
+              "endFrame": 243
+            },
+            {
+              "word": "산속에",
+              "startFrame": 243,
+              "endFrame": 258
+            },
+            {
+              "word": "있었지만",
+              "startFrame": 258,
+              "endFrame": 277
+            },
+            {
+              "word": "조용히",
+              "startFrame": 277,
+              "endFrame": 292
+            },
+            {
+              "word": "책만",
+              "startFrame": 292,
+              "endFrame": 303
+            },
+            {
+              "word": "읽은게",
+              "startFrame": 303,
+              "endFrame": 314
+            },
+            {
+              "word": "아닙니다.",
+              "startFrame": 314,
+              "endFrame": 339
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-004",
+      "startFrame": 351,
+      "endFrame": 419,
+      "mediaFile": "media/ë¤ì´ë¡ë (2).jpg",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "항상 품속에 칼을 차고 다녔어요.",
+          "startFrame": 351,
+          "endFrame": 419,
+          "words": [
+            {
+              "word": "항상",
+              "startFrame": 351,
+              "endFrame": 351
+            },
+            {
+              "word": "품속에",
+              "startFrame": 351,
+              "endFrame": 368
+            },
+            {
+              "word": "칼을",
+              "startFrame": 368,
+              "endFrame": 378
+            },
+            {
+              "word": "차고",
+              "startFrame": 378,
+              "endFrame": 385
+            },
+            {
+              "word": "다녔어요.",
+              "startFrame": 385,
+              "endFrame": 419
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-005",
+      "startFrame": 428,
+      "endFrame": 624,
+      "mediaFile": "media/overlay_frame.png",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "문정왕호가 날아망치고 있을 때 이왕은 조용히 사직서를 쓴반면 조식은 상소문을 올립니다.",
+          "startFrame": 428,
+          "endFrame": 624,
+          "words": [
+            {
+              "word": "문정왕호가",
+              "startFrame": 428,
+              "endFrame": 447
+            },
+            {
+              "word": "날아망치고",
+              "startFrame": 447,
+              "endFrame": 466
+            },
+            {
+              "word": "있을",
+              "startFrame": 466,
+              "endFrame": 473
+            },
+            {
+              "word": "때",
+              "startFrame": 473,
+              "endFrame": 488
+            },
+            {
+              "word": "이왕은",
+              "startFrame": 488,
+              "endFrame": 503
+            },
+            {
+              "word": "조용히",
+              "startFrame": 503,
+              "endFrame": 517
+            },
+            {
+              "word": "사직서를",
+              "startFrame": 517,
+              "endFrame": 531
+            },
+            {
+              "word": "쓴반면",
+              "startFrame": 531,
+              "endFrame": 559
+            },
+            {
+              "word": "조식은",
+              "startFrame": 559,
+              "endFrame": 575
+            },
+            {
+              "word": "상소문을",
+              "startFrame": 575,
+              "endFrame": 594
+            },
+            {
+              "word": "올립니다.",
+              "startFrame": 594,
+              "endFrame": 624
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-006",
+      "startFrame": 633,
+      "endFrame": 724,
+      "mediaFile": "media/ë¤ì´ë¡ë (2).jpg",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "대비께서는 깊은 군궐의 과부일 뿐입니다.",
+          "startFrame": 633,
+          "endFrame": 724,
+          "words": [
+            {
+              "word": "대비께서는",
+              "startFrame": 633,
+              "endFrame": 657
+            },
+            {
+              "word": "깊은",
+              "startFrame": 657,
+              "endFrame": 670
+            },
+            {
+              "word": "군궐의",
+              "startFrame": 670,
+              "endFrame": 683
+            },
+            {
+              "word": "과부일",
+              "startFrame": 683,
+              "endFrame": 697
+            },
+            {
+              "word": "뿐입니다.",
+              "startFrame": 697,
+              "endFrame": 724
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-007",
+      "startFrame": 733,
+      "endFrame": 806,
+      "mediaFile": "media/overlay_frame.png",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "왕은 그냥 아빠 없는 어린애일 뿐입니다.",
+          "startFrame": 733,
+          "endFrame": 806,
+          "words": [
+            {
+              "word": "왕은",
+              "startFrame": 733,
+              "endFrame": 745
+            },
+            {
+              "word": "그냥",
+              "startFrame": 745,
+              "endFrame": 755
+            },
+            {
+              "word": "아빠",
+              "startFrame": 755,
+              "endFrame": 764
+            },
+            {
+              "word": "없는",
+              "startFrame": 764,
+              "endFrame": 773
+            },
+            {
+              "word": "어린애일",
+              "startFrame": 773,
+              "endFrame": 788
+            },
+            {
+              "word": "뿐입니다.",
+              "startFrame": 788,
+              "endFrame": 806
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-008",
+      "startFrame": 806,
+      "endFrame": 938,
+      "mediaFile": "media/ë¤ì´ë¡ë (2).jpg",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "와, 지금으로 치면 대통령한테 쌍욕 박은 겁니다.",
+          "startFrame": 806,
+          "endFrame": 938,
+          "words": [
+            {
+              "word": "와,",
+              "startFrame": 806,
+              "endFrame": 833
+            },
+            {
+              "word": "지금으로",
+              "startFrame": 850,
+              "endFrame": 860
+            },
+            {
+              "word": "치면",
+              "startFrame": 860,
+              "endFrame": 880
+            },
+            {
+              "word": "대통령한테",
+              "startFrame": 880,
+              "endFrame": 902
+            },
+            {
+              "word": "쌍욕",
+              "startFrame": 902,
+              "endFrame": 914
+            },
+            {
+              "word": "박은",
+              "startFrame": 914,
+              "endFrame": 923
+            },
+            {
+              "word": "겁니다.",
+              "startFrame": 923,
+              "endFrame": 938
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    },
+    {
+      "id": "scene-009",
+      "startFrame": 958,
+      "endFrame": 1009,
+      "mediaFile": "media/overlay_frame.png",
+      "mediaType": "image",
+      "captions": [
+        {
+          "text": "이게 그 유명한 단성소입니다.",
+          "startFrame": 958,
+          "endFrame": 1009,
+          "words": [
+            {
+              "word": "이게",
+              "startFrame": 958,
+              "endFrame": 964
+            },
+            {
+              "word": "그",
+              "startFrame": 964,
+              "endFrame": 975
+            },
+            {
+              "word": "유명한",
+              "startFrame": 975,
+              "endFrame": 988
+            },
+            {
+              "word": "단성소입니다.",
+              "startFrame": 988,
+              "endFrame": 1009
+            }
+          ]
+        }
+      ],
+      "imageAssets": []
+    }
+  ]
+}
